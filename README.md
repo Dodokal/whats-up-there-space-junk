@@ -32,12 +32,6 @@ The notebook writes `site/data/objects.json`, `stats.json` and `world.json`. If 
 - Positions use simple Kepler + J2 maths, not SGP4. They're fine for teaching, but they're not for real spaceflight.
 - Small satellites released from the ISS carry the ISS's 1998 launch date in SATCAT, so the notebook re-dates them from neighbouring catalogue numbers.
 
-## Put it online (GitHub Pages)
-
-1. Push this folder to a GitHub repo (e.g. `whats-up-there`).
-2. In the repo, go to **Settings → Pages → Source: GitHub Actions**.
-3. `pages.yml` deploys `site/` on every push. `update-data.yml` reruns the notebook every day at 03:17 UTC and commits fresh data, which triggers a new deploy.
-4. The site will be at `https://<user>.github.io/whats-up-there/`.
 
 ## Project structure
 
