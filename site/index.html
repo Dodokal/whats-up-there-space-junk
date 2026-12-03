@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What's Up There?</title>
+<meta name="description" content="A space-junk explorer for young learners: every tracked object around Earth on a live 3D globe, with the story of how it got there and the rules that guide it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- The globe sits behind everything; the story scrolls over it -->
+<div id="stage" aria-hidden="false">
+  <canvas id="globe" aria-label="3D globe of Earth with every tracked object in orbit drawn as a dot"></canvas>
+  <div id="loading" class="loading" role="status">
+    <div class="loading-ring"></div>
+    <p id="loading-text">Loading the sky… 0 MB</p>
+  </div>
+</div>
+
+<!-- Globe tools: always available -->
+<div class="tools" role="toolbar" aria-label="Globe controls">
+  <button id="t-play" class="tool" aria-pressed="true" title="Pause or play time">Pause</button>
+  <button id="t-speed" class="tool" title="Change how fast time runs">Real speed</button>
+  <button id="t-in" class="tool sq" title="Zoom in" aria-label="Zoom in">+</button>
+  <button id="t-out" class="tool sq" title="Zoom out" aria-label="Zoom out">−</button>
+</div>
+
+<aside id="card" class="card" hidden aria-live="polite">
+  <button id="card-x" class="card-x" aria-label="Close">×</button>
+  <p id="card-kind" class="card-kind"></p>
+  <h3 id="card-name"></h3>
+  <dl id="card-facts"></dl>
+  <p id="card-note" class="card-note"></p>
+</aside>
+
+<main id="story">
+
+  <!-- 0 · HERO -->
+  <section class="step hero" data-mode="intro">
+    <div class="panel">
+      <h1>What's up there?</h1>
+      <p class="lead">Thousands of machines are flying around our planet right now. Some are working hard. Many are broken pieces we call <strong>space junk</strong>.</p>
+      <div class="big-row">
+        <div class="big"><b data-stat="in_orbit.total">—</b><span>things we can track in orbit</span></div>
+        <div class="big"><b data-stat="in_orbit.working" class="c-working">—</b><span>working satellites</span></div>
+        <div class="big"><b data-stat="junk" class="c-debris">—</b><span>pieces of junk, old satellites and rocket parts</span></div>
+      </div>
+      <p class="small">Real data from the public satellite catalogue, updated <span data-stat="updated_human">—</span>. Drag the globe to spin it, and tap any dot.</p>
+      <p class="scroll-hint">Scroll to start the journey ↓</p>
+    </div>
+  </section>
+
+  <!-- 1 · WHAT IS UP THERE -->
+  <section class="step" data-mode="types" id="look-up">
+    <div class="panel">
+      <p class="kicker">Chapter 1</p>
+      <h2>Look up! Four kinds of things</h2>
+      <p>Every dot on the globe is one real object, big enough for radar and telescopes on the ground to follow. Tap a colour to hide or show it.</p>
+      <div id="type-rows" class="rows" role="group" aria-label="Show or hide each kind of object"></div>
+      <p class="small">Working satellites sit where they really are right now. For junk and old objects we know how high they fly and how their path is tilted, but their exact spot along that path is estimated.</p>
+    </div>
+  </section>
+
+  <!-- 2 · ORBIT ZONES -->
+  <section class="step" data-mode="zones" id="zones">
+    <div class="panel">
+      <p class="kicker">Chapter 2</p>
+      <h2>Low, middle and high</h2>
+      <p>Satellites live at different heights, a bit like floors in a very tall building.</p>
+      <ol class="zones">
+        <li><b>Low orbit</b> <span>up to 2,000 km</span><em><b data-stat="zones.low">—</b> objects. Space stations, Earth-watching satellites and internet satellites. Very crowded!</em></li>
+        <li><b>Middle orbit</b> <span>2,000 to 35,000 km</span><em><b data-stat="zones.middle">—</b> objects. Navigation satellites that help phones and maps know where you are.</em></li>
+        <li><b>High orbit</b> <span>about 36,000 km</span><em><b data-stat="zones.high">—</b> objects. TV and weather satellites that seem to hover over one spot. Look for the ring!</em></li>
+      </ol>
+      <p class="small">Fun fact: a satellite in low orbit goes all the way around Earth in about 90 minutes. Tap the speed button at the bottom of the screen to watch them race around.</p>
+    </div>
+  </section>
+
+  <!-- 3 · TIMELINE -->
+  <section class="step" data-mode="years" id="timeline">
+    <div class="panel wide">
+      <p class="kicker">Chapter 3</p>
+      <h2>How did it get so crowded?</h2>
+      <p>It started on <b>4 October 1957</b>, when the Soviet Union launched <b>Sputnik 1</b>, a shiny ball the size of a beach ball. For about 60 years, between 100 and 150 satellites went up each year. Then everything changed.</p>
+      <div class="fig" id="years-fig" role="img" aria-label="Bar chart of satellites launched each year"></div>
+      <div class="year-ctl">
+        <button id="y-play" class="btn">▶ Play</button>
+        <input id="y-range" type="range" min="1957" max="2026" value="2026" aria-label="Year">
+        <output id="y-out" for="y-range">2026</output>
+      </div>
+      <p id="y-caption" class="small">The globe shows everything launched up to this year that is <em>still up there today</em>.</p>
+      <p>In <b data-stat="peak_year">—</b> alone, <b data-stat="peak_launched">—</b> satellites were launched. Most belong to big “constellations” that beam internet from space. One company, SpaceX, has <b data-stat="starlink">—</b> Starlink satellites in orbit right now.</p>
+      <details class="table-view"><summary>See the numbers as a table</summary><div id="years-table" class="scroll"></div></details>
+    </div>
+  </section>
+
+  <!-- 4 · COUNTRIES -->
+  <section class="step" data-mode="owners" id="countries">
+    <div class="panel wide">
+      <p class="kicker">Chapter 4</p>
+      <h2>Whose are they?</h2>
+      <p>Every satellite belongs to a country, a company or a group of countries. The map colours each country by how many satellites it has in orbit. Tap a name to light up its satellites.</p>
+      <div class="legend-ramp"><span>Map: few</span><i></i><span>many satellites</span></div>
+      <div id="owner-rows" class="rows" role="group" aria-label="Satellites in orbit by owner"></div>
+      <p class="small">Counts are satellites still in orbit (working or not). Groups like the European Space Agency own satellites too.</p>
+      <h3>Africa in space</h3>
+      <p>African countries have been launching their own satellites since <b data-stat="africa_first">—</b>. Today <b data-stat="africa_count">—</b> African countries appear in the catalogue.</p>
+      <ol id="africa-list" class="africa"></ol>
+      <p class="callout">No satellite in the public catalogue belongs to <b>Malawi</b> yet. The first one could be designed by someone reading this page.</p>
+    </div>
+  </section>
+
+  <!-- 5 · HOW JUNK IS MADE -->
+  <section class="step" data-mode="events" id="junk">
+    <div class="panel wide">
+      <p class="kicker">Chapter 5</p>
+      <h2>How is space junk made?</h2>
+      <p>Most junk comes from things breaking apart: old fuel tanks exploding, satellites crashing, or countries blowing up their own satellites as weapon tests. One break-up can make thousands of pieces. Tap a story to see its pieces on the globe.</p>
+      <div id="event-list" class="events" role="group" aria-label="Debris events"></div>
+      <div class="facts">
+        <div><b>1.2 million</b><span>pieces bigger than a fingernail (1 cm) are thought to be up there. Most are too small to track. (ESA estimate, 2025)</span></div>
+        <div><b>28,000 km/h</b><span>is roughly how fast things fly in low orbit. At that speed even a small bolt hits harder than a bullet.</span></div>
+        <div><b>39 times</b><span>the International Space Station had moved out of the way of junk by November 2024.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · RULES -->
+  <section class="step" data-mode="rules" id="rules">
+    <div class="panel wide">
+      <p class="kicker">Chapter 6</p>
+      <h2>Are there rules in space?</h2>
+      <p>Yes, but space has no police. Some rules are <span class="tag law">law</span>, written in treaties that countries sign. Others are <span class="tag promise">promises</span>: good advice that countries choose to follow.</p>
+      <ol class="rules" id="rules-list"></ol>
+      <p class="small">Think about it: if your football lands in a neighbour's garden and breaks a window, who pays? The 1972 rule says the country that launched a satellite pays for damage it causes.</p>
+    </div>
+  </section>
+
+  <!-- 7 · CLEAN UP -->
+  <section class="step" data-mode="clean" id="cleanup">
+    <div class="panel">
+      <p class="kicker">Chapter 7</p>
+      <h2>Can we clean it up?</h2>
+      <p>Engineers are learning how. In 2024 a Japanese spacecraft called <b>ADRAS-J</b> flew to an old rocket part and came as close as about <b>15 metres</b>, taking photos to plan how a future mission could grab it.</p>
+      <p>Europe wants to stop making new junk by <b>2030</b>. More than 200 groups from over 30 countries have signed the <b>Zero Debris Charter</b>, a promise to clean up after themselves in space.</p>
+      <p>Good news from low orbit: low junk slowly falls back and burns up in the air. That is why almost every piece from the 2019 and 2021 tests is already gone. High junk can stay for hundreds of years.</p>
+      <h3>What can you do?</h3>
+      <ul class="do">
+        <li>Look up! On a clear night, satellites look like slow, steady stars moving across the sky.</li>
+        <li>Ask questions: who owns a satellite, and what happens when it stops working?</li>
+        <li>Learn maths, science and coding. Africa's space programmes need you.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8 · QUIZ -->
+  <section class="step" data-mode="quiz" id="quiz">
+    <div class="panel wide">
+      <p class="kicker">Your turn</p>
+      <h2>Space junk quiz</h2>
+      <div id="quiz-box"></div>
+    </div>
+  </section>
+
+  <footer class="step foot" data-mode="intro">
+    <div class="panel wide">
+      <h2>Where the data comes from</h2>
+      <ul class="sources">
+        <li>Satellite positions and the full object catalogue: <a href="https://celestrak.org">CelesTrak</a> (Dr T.S. Kelso), from US Space Force tracking data. Updated <span data-stat="updated_human">—</span>.</li>
+        <li>Junk estimates: <a href="https://www.esa.int/Space_Safety/Space_Debris/ESA_Space_Environment_Report_2025">ESA Space Environment Report 2025</a>.</li>
+        <li>Space law: <a href="https://www.unoosa.org/oosa/en/ourwork/spacelaw/treaties.html">UN Office for Outer Space Affairs</a>; <a href="https://www.fcc.gov/document/fcc-adopts-new-5-year-rule-deorbiting-satellites-0">US FCC 5-year rule</a>; <a href="https://digitallibrary.un.org/record/3997622">UN resolution 77/41</a>; <a href="https://www.esa.int/Space_Safety/Clean_Space/The_Zero_Debris_Charter">Zero Debris Charter</a>.</li>
+        <li>Clean-up: <a href="https://astroscale.com/en/news/astroscales-adras-j-achieves-historic-15-meter-approach-to-space-debris">Astroscale ADRAS-J</a>. Space station dodges: <a href="https://www.livescience.com/space/space-exploration/iss-dodges-its-39th-piece-of-potentially-hazardous-space-junk-experts-say-it-wont-be-the-last">Live Science, Nov 2024</a>.</li>
+        <li>Country borders: Natural Earth via <a href="https://github.com/topojson/world-atlas">world-atlas</a>.</li>
+      </ul>
+      <p class="small">How the globe works: working satellites are moved with their real orbit data. Junk, rocket parts and old satellites use their real height and tilt, with their position along the orbit estimated. Positions are simplified (no air drag), good for learning, not for steering spacecraft.</p>
+      <p class="small">Made by a Copernicus Master in Digital Earth web-cartography team, for space education with young learners in Malawi.</p>
+      <h3>Members</h3>
+      <ul class="members">
+        <li>Kalid Hassen Yasin: <a href="https://dodokal.github.io/Kalid_Portfolio/">link</a></li>
+        <li>Aagya Dhungana: <a href="https://aagyad.github.io/Aagyadhungana.github.io/index.html">link</a></li>
+        <li>Chippo Ruth Mchenga: <a href="https://storymaps.arcgis.com/collections/5267b0d95b2e4fafa849540cd1946186">link</a></li>
+      </ul>
+    </div>
+  </footer>
+</main>
+
+<div id="tip" class="tip" role="tooltip" hidden></div>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"}}</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
