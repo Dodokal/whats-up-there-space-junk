@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teacher's Guide · What's Up There?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE   practical, calm, for busy teachers: one page per lesson, nothing to look up elsewhere
+IDEA    a printed lesson-plan card set, one card per chapter of the website
+PICTURE the chapter number as a large seal at the top of each card
+COLOUR  black on white for cheap printing; one gold accent (#b7791f) for headings
+TYPE    Fraunces titles + Literata body, large (12.5 pt print)
+LAYOUT  A4 pages; on screen a single column with a print button
+*/
+:root{--ink:#16152b;--muted:#4a4a63;--acc:#b7791f;--line:#d9d6e6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f3f1ea;color:var(--ink);font:18px/1.55 "Literata",Georgia,"Times New Roman",serif}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.bar{position:sticky;top:0;z-index:2;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  padding:12px max(4vw,16px);background:#16152b;color:#fff}
+.bar a,.bar button{color:#fff;font:600 17px "Literata",Georgia,serif}
+.bar button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #fff8;background:none;cursor:pointer}
+.page{background:#fff;max-width:800px;margin:24px auto;padding:44px 52px;box-shadow:0 2px 14px rgba(0,0,0,.08)}
+h1{font:800 44px/1.05 "Fraunces",Georgia,serif;margin:0 0 10px}
+h2{font:800 32px/1.1 "Fraunces",Georgia,serif;margin:0}
+h3{font:700 18px/1.3 "Literata",Georgia,serif;color:var(--acc);margin:16px 0 4px}
+p{margin:0 0 10px}ul,ol{margin:0 0 6px;padding-left:22px}li{margin-bottom:3px}
+.head{display:flex;gap:18px;align-items:center;border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:6px}
+.seal{flex:none;width:68px;height:68px;border-radius:50%;border:3px solid var(--acc);display:grid;place-items:center;font:800 30px "Fraunces",Georgia,serif;color:var(--acc)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:16px;color:var(--muted);margin-top:4px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 28px}
+.steps li b{display:inline-block;min-width:4.2em}
+.box{border:1.5px dashed var(--acc);border-radius:10px;padding:8px 12px;margin-top:12px;font-size:17px}
+table{border-collapse:collapse;width:100%;font-size:16px;margin:6px 0}
+td,th{border:1px solid var(--line);padding:4px 8px;text-align:left}td.n{text-align:right;white-space:nowrap}
+.small{font-size:15px;color:var(--muted)}
+@media (max-width:640px){.page{padding:24px 18px;margin:12px 8px}.grid{grid-template-columns:1fr}h1{font-size:36px}}
+@page{size:A4;margin:14mm}
+@media print{
+  body{background:#fff;font-size:12.5pt}
+  .bar{display:none}
+  .page{box-shadow:none;margin:0;padding:0;max-width:none;break-after:page}
+  .page:last-child{break-after:auto}
+  a{color:var(--ink);text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="bar"><a href="index.html">← Back to the website</a><button id="print">Print this guide</button></div>
+
+<section class="page">
+  <h1>What's Up There?</h1>
+  <p style="font-size:21px">Teacher's guide: eight one-page lesson plans, one for each chapter of the website.</p>
+  <h3>Who it is for</h3>
+  <p>Learners aged about 9 to 13, in a classroom, an astronomy club or at home. Each lesson takes 40 minutes. You can teach them in order or pick single ones.</p>
+  <h3>What you need</h3>
+  <ul>
+    <li>One device with the website, shown to the class (projector, TV or passed around in groups). If the internet is slow, tap <b>Lite</b> at the top. After one visit the site also works offline on the same device.</li>
+    <li>The website is in English, Chichewa, Amharic and Nepali (choose at the top). The non-English versions are first drafts.</li>
+    <li>Paper, pencils, string, a ball. Each lesson lists anything extra.</li>
+    <li><b>No device?</b> Every lesson has an activity that works with no screen. Read out the "Numbers to share" instead.</li>
+  </ul>
+  <h3>Big ideas across the eight lessons</h3>
+  <ol>
+    <li>Thousands of human-made objects circle Earth; about half no longer work.</li>
+    <li>They live at different heights, for different jobs.</li>
+    <li>Launches grew slowly for 60 years, then very fast.</li>
+    <li>A few countries own most satellites; Africa's space story has only just begun.</li>
+    <li>Junk is mostly made by things breaking apart.</li>
+    <li>Space has rules: some are laws, some are promises.</li>
+    <li>People are learning to clean up, and low junk falls back by itself.</li>
+    <li>You can see some satellites yourself, tonight.</li>
+  </ol>
+  <h3>Numbers to share (from the website on the day this guide was printed)</h3>
+  <table>
+    <tr><td>Objects tracked in orbit</td><td class="n" data-stat="in_orbit.total">34,954</td></tr>
+    <tr><td>Working satellites</td><td class="n" data-stat="in_orbit.working">17,429</td></tr>
+    <tr><td>Junk, old satellites and rocket parts</td><td class="n" data-stat="junk">17,525</td></tr>
+    <tr><td>Satellites launched in the busiest year (<span data-stat="peak_year">2025</span>)</td><td class="n" data-stat="peak_launched">4,509</td></tr>
+  </table>
+  <p class="small">The website updates these every day. Data: CelesTrak satellite catalogue; ESA Space Environment Report 2025.</p>
+  <div class="box"><b>Safety for Lesson 8:</b> night-time sky watching must be done with a parent or another trusted adult, in a safe place.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">1</div><div><h2>Look up! Four kinds of things</h2><div class="meta"><span>40 min</span><span>Website chapter 1</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>say what a satellite is</li><li>name the four kinds of objects in orbit</li><li>explain why "space junk" is a problem</li></ul></div>
+    <div><h3>Key words</h3><p>satellite, orbit, space junk (debris), rocket part, tracking</p><h3>Materials</h3><p>Paper cut into 20 small cards, coloured pencils</p></div>
+  </div>
+  <h3>Steps</h3>
+  <ol class="steps">
+    <li><b>5 min</b> Ask: "What do you think is flying above us right now?" Write every answer on the board.</li>
+    <li><b>10 min</b> Show the globe. Tap a few dots and read the card aloud: name, owner, height, speed. Switch the four colours on and off.</li>
+    <li><b>15 min</b> Card sort: groups get cards with things like "weather satellite", "broken solar panel", "empty rocket stage", "TV satellite", "a lost glove" (a real astronaut lost one in 1965). Sort into the four kinds.</li>
+    <li><b>5 min</b> Talk: why would a broken satellite be dangerous to a working one?</li>
+    <li><b>5 min</b> Exit ticket: each learner draws one kind of object and labels it.</li>
+  </ol>
+  <h3>Check for understanding</h3>
+  <p>Can learners explain the difference between a working satellite and a junk piece in one sentence?</p>
+  <div class="box"><b>No screen:</b> sprinkle rice around a ball (Earth). Blue rice is working satellites, red rice is junk. Count a handful: about half is red.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">2</div><div><h2>Low, middle and high</h2><div class="meta"><span>40 min</span><span>Website chapter 2</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>name the three orbit zones</li><li>match each zone to a job</li><li>use a scale model</li></ul></div>
+    <div><h3>Key words</h3><p>low orbit, middle orbit, high (geostationary) orbit, scale, kilometre</p><h3>Materials</h3><p>A football (about 22 cm wide), string, ruler, sticky tape</p></div>
+  </div>
+  <h3>Steps</h3>
+  <ol class="steps">
+    <li><b>5 min</b> Ask: "If Earth were this football, how far away is the space station?" Take guesses.</li>
+    <li><b>10 min</b> Show the zoomed-out globe with the three rings. Read the three zone cards.</li>
+    <li><b>15 min</b> Build the scale model. With the football as Earth (radius 11 cm), cut string from the ball's surface:</li>
+  </ol>
+  <table>
+    <tr><th>Object</th><th>Real height</th><th>String length</th></tr>
+    <tr><td>Space station (low orbit)</td><td class="n">about 400 km</td><td class="n">7 mm</td></tr>
+    <tr><td>Navigation satellites (middle)</td><td class="n">about 20,200 km</td><td class="n">35 cm</td></tr>
+    <tr><td>TV and weather satellites (high)</td><td class="n">about 35,800 km</td><td class="n">62 cm</td></tr>
+  </table>
+  <ol class="steps" start="4">
+    <li><b>5 min</b> Talk: the space station is only 7 mm from the ball! Why is low orbit the most crowded?</li>
+    <li><b>5 min</b> Tap the speed button and watch low satellites race around (about 90 minutes per lap).</li>
+  </ol>
+  <div class="box"><b>Maths extension:</b> scale = 11 cm ÷ 6,371 km. Learners check one string length themselves.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">3</div><div><h2>How did it get so crowded?</h2><div class="meta"><span>40 min</span><span>Website chapter 3</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>read a bar chart</li><li>describe a trend over time</li><li>name the first satellite</li></ul></div>
+    <div><h3>Key words</h3><p>launch, bar chart, trend, Sputnik, constellation</p><h3>Materials</h3><p>A long rope or tape on the floor, paper labels</p></div>
+  </div>
+  <h3>Steps</h3>
+  <ol class="steps">
+    <li><b>5 min</b> Story: 4 October 1957, Sputnik 1, the size of a big beach ball, beeping from space.</li>
+    <li><b>10 min</b> Press <b>Play</b> on the year slider. Learners shout "stop!" when they see the bars jump.</li>
+    <li><b>15 min</b> Human timeline: lay a rope from 1957 to today. Learners stand at: Sputnik (1957), the year they were born, a parent's birth year, and the busiest year. Read the bar height for each.</li>
+    <li><b>5 min</b> Talk: why did launches jump after 2019? (Thousands of small internet satellites.)</li>
+    <li><b>5 min</b> Exit ticket: "Before 2019, about ___ satellites a year. Now about ___."</li>
+  </ol>
+  <h3>Check for understanding</h3>
+  <p>Learners can point to the busiest year on the chart and read its value from the tooltip or the table.</p>
+  <div class="box"><b>No screen:</b> draw the chart on the board as a "staircase" using the table in the website footer or the numbers on the cover page.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">4</div><div><h2>Whose are they?</h2><div class="meta"><span>40 min</span><span>Website chapter 4</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>read a coloured (choropleth) map</li><li>compare countries using numbers</li><li>plan a simple satellite mission for Malawi</li></ul></div>
+    <div><h3>Key words</h3><p>owner, map legend, compare, mission, Africa</p><h3>Materials</h3><p>Outline map of Africa (one per group), pencils</p></div>
+  </div>
+  <h3>Steps</h3>
+  <ol class="steps">
+    <li><b>5 min</b> Ask: "Which country do you think owns the most satellites?" Then show the bars.</li>
+    <li><b>10 min</b> Read the map legend together: light means few, dark means many. Tap "All African countries together".</li>
+    <li><b>10 min</b> On the outline map, colour the African countries in the website list. Add the year of each country's first satellite.</li>
+    <li><b>10 min</b> Mission design: no satellite belongs to Malawi yet. In groups, what should Malawi's first satellite do? (Watch Lake Malawi? Help farmers with rain? Connect schools?) Draw it.</li>
+    <li><b>5 min</b> Each group shares its mission in one sentence.</li>
+  </ol>
+  <div class="box"><b>Link to real life:</b> several African countries started with small "CubeSats" built by university students, the size of a loaf of bread.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">5</div><div><h2>How is space junk made?</h2><div class="meta"><span>40 min</span><span>Website chapter 5</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>name three ways junk is made</li><li>explain a chain reaction</li><li>explain why speed makes small pieces dangerous</li></ul></div>
+    <div><h3>Key words</h3><p>collision, explosion, missile test, chain reaction (Kessler effect), speed</p><h3>Materials</h3><p>Old paper sheets, a space in the playground</p></div>
+  </div>
+  <h3>Steps</h3>
+  <ol class="steps">
+    <li><b>5 min</b> Tap the four stories on the website and show each cloud of pieces on the globe.</li>
+    <li><b>10 min</b> Tear one sheet of paper into as many pieces as possible in 30 seconds. Count them: one "satellite" became many.</li>
+    <li><b>15 min</b> Chain-reaction game (outside): 2 learners are "junk" and walk slowly; everyone else is a "satellite". Anyone tagged by junk becomes junk too. Count the junk after each minute. It grows faster and faster.</li>
+    <li><b>5 min</b> Talk: why did the 2009 crash and the missile tests worry everyone?</li>
+    <li><b>5 min</b> Exit ticket: "Junk is made when…" (three endings).</li>
+  </ol>
+  <div class="box"><b>Speed fact:</b> things in low orbit move at about 28,000 km/h. That is about 8 km every second. Count "one" aloud: the space station just flew from one town to the next.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">6</div><div><h2>Are there rules in space?</h2><div class="meta"><span>40 min</span><span>Website chapter 6</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>tell a law from a promise</li><li>explain who pays for damage</li><li>argue for a new space rule</li></ul></div>
+    <div><h3>Key words</h3><p>treaty, law, promise (guideline), United Nations, responsibility</p><h3>Materials</h3><p>Name cards for countries, a "UN" table</p></div>
+  </div>
+  <h3>Steps</h3>
+  <ol class="steps">
+    <li><b>5 min</b> The football question from the website: your ball breaks a neighbour's window. Who pays? Link it to the 1972 Liability Convention.</li>
+    <li><b>10 min</b> Read the timeline. Learners sort the eight rules into "law" and "promise" piles.</li>
+    <li><b>20 min</b> Mini UN meeting: each group is a country. Proposal: "Every satellite must come down within 5 years after its job ends." Groups discuss, then vote. Was it easy to agree? Why?</li>
+    <li><b>5 min</b> Talk: if nobody is forced to follow a promise, why do countries sign it?</li>
+  </ol>
+  <h3>Check for understanding</h3>
+  <p>Learners can give one example of a space law and one of a space promise.</p>
+  <div class="box"><b>Fair discussion:</b> keep the focus on rules and sharing space, not on blaming any one country.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">7</div><div><h2>Can we clean it up?</h2><div class="meta"><span>40 min</span><span>Website chapter 7</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>describe one real clean-up mission</li><li>design and test a junk catcher</li><li>explain why low junk falls back by itself</li></ul></div>
+    <div><h3>Key words</h3><p>clean-up, design, prototype, test, re-entry</p><h3>Materials</h3><p>Recycled materials (bottles, string, sticks, tape), a ball of paper as "junk"</p></div>
+  </div>
+  <h3>Steps</h3>
+  <ol class="steps">
+    <li><b>5 min</b> Read about ADRAS-J: it flew to an old rocket part and came within about 15 metres.</li>
+    <li><b>20 min</b> Engineering challenge: in groups, build a "junk catcher" (net, hook, sticky pad, claw) that can grab the paper ball without touching it with hands.</li>
+    <li><b>10 min</b> Test each design 3 times. Count successes. Improve it once.</li>
+    <li><b>5 min</b> Talk: why must a catcher move very gently near junk?</li>
+  </ol>
+  <h3>Check for understanding</h3>
+  <p>Learners can explain why pieces from the 2019 and 2021 tests are almost all gone (low junk falls and burns up).</p>
+  <div class="box"><b>Career link:</b> engineers, coders, map-makers and scientists all work on space safety. Invite a local engineer or a university student to speak.</div>
+</section>
+
+<section class="page">
+  <div class="head"><div class="seal">8</div><div><h2>Tonight's sky</h2><div class="meta"><span>20 min in class + 20 min at home with an adult</span><span>Website chapter 8</span></div></div></div>
+  <div class="grid">
+    <div><h3>Learners will be able to</h3><ul><li>find a satellite pass time for their town</li><li>use compass directions</li><li>record a real observation</li></ul></div>
+    <div><h3>Key words</h3><p>pass, compass direction, sunset, observe, record</p><h3>Materials</h3><p>Observation sheet (below), a simple compass or knowing where the sun sets (west)</p></div>
+  </div>
+  <h3>In class</h3>
+  <ol class="steps">
+    <li><b>5 min</b> Pick your town on the website. Read the next pass: time, where it appears, how high, how long.</li>
+    <li><b>10 min</b> Practise directions in the playground: where does the sun set (west)? Point north, south-east and so on.</li>
+    <li><b>5 min</b> Copy the pass details onto the sheet.</li>
+  </ol>
+  <h3>At home, with a parent or trusted adult</h3>
+  <p>Go out 5 minutes early, away from bright lights. Let your eyes get used to the dark. Look for a steady "star" that moves smoothly and does not blink.</p>
+  <table>
+    <tr><th>Date</th><th>Satellite</th><th>Time</th><th>Appeared in</th><th>Did you see it?</th></tr>
+    <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>&nbsp;</td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="box"><b>Note:</b> pass times come from the website, which uses orbit data from the same day. Clouds or city lights can hide a pass, so try more than one night. Finish the unit with the website quiz.</div>
+</section>
+
+<script>
+{
+  document.getElementById('print').addEventListener('click', () => { try { window.print(); } catch (e) {} });
+  // fill the cover numbers from the live data when available
+  fetch('data/stats.json').then(r => r.json()).then(s => {
+    const io = s.in_orbit, f = n => Number(n).toLocaleString('en-US');
+    const v = { 'in_orbit.total': f(io.total), 'in_orbit.working': f(io.working), junk: f(io.old + io.rocket + io.debris + io.unknown),
+                peak_year: s.peak_year, peak_launched: f(s.peak_launched) };
+    document.querySelectorAll('[data-stat]').forEach(el => { if (v[el.dataset.stat] !== undefined) el.textContent = v[el.dataset.stat]; });
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>

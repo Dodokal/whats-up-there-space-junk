@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T21:43+00:00",
+ "updated": "2026-12-03T22:47+00:00",
  "sources": {
-  "active_tle": "https://raw.githubusercontent.com/jtmiclat/celestrak-historical/main/raw-data/tle-data.txt (CelesTrak GROUP=active mirror)",
-  "satcat": "https://raw.githubusercontent.com/astrion-tech/celestrak-mirror/main/satcat/satcat.csv (CelesTrak SATCAT mirror)",
+  "active_tle": "CelesTrak GROUP=active (via public GitHub mirror)",
+  "satcat": "CelesTrak SATCAT (via public GitHub mirror)",
   "world": "world-atlas@2.0.2 countries-110m.json"
  },
  "in_orbit": {
