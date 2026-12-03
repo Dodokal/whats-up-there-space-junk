@@ -32,34 +32,6 @@ The notebook writes `site/data/objects.json`, `stats.json` and `world.json`. If 
 - Positions use simple Kepler + J2 maths, not SGP4. They're fine for teaching, but they're not for real spaceflight.
 - Small satellites released from the ISS carry the ISS's 1998 launch date in SATCAT, so the notebook re-dates them from neighbouring catalogue numbers.
 
-## Languages
-
-All words live in `site/lang/<code>.json` (`en`, `ny` Chichewa, `am` Amharic, `ne` Nepali). Each line is `"key": "text"`, and placeholders like `{n}` or `<b data-stat="…">` must stay as they are. A missing key falls back to English. To add a language, copy `en.json`, translate it, and add the code to `LANGS` in `js/i18n.js` and to the menu in `index.html`.
-
-**The Chichewa, Amharic and Nepali files are first drafts and need checking by native speakers before use with children.** Chippo can check Chichewa, Kalid Amharic and Aagya Nepali. Each non-English page shows a "draft translation" note until you empty `ui.draft` in that language file.
-
-The language and Lite setting are kept in the address, so you can share a direct link, e.g. `…/#ny-lite` for Chichewa Lite.
-
-## Slow internet and offline use
-
-- **Lite mode** loads `objects-lite.json` instead of `objects.json`. That's about 1.3 MB instead of 3.6 MB (about 0.35 MB instead of 0.9 MB over the network, since GitHub Pages compresses files). It holds all working satellites except most Starlinks, plus a fixed 1-in-5 sample of everything else. All the numbers on the page stay complete. Lite turns on by itself when the phone reports a slow connection or "data saver".
-- **Offline:** `sw.js` stores the pages, code, language files and lite data on the first visit, so the site then opens with no internet (on the real website, not in previews). When you change site files, bump `VERSION` in `sw.js`.
-- three.js and satellite.js are in `site/vendor/`, so nothing needs a CDN except the Google fonts. Without them the browser falls back to Georgia or Times.
-
-## Tonight's sky
-
-`js/passes.js` predicts passes with SGP4 (satellite.js) from real TLEs in `data/bright.json`. That file uses CelesTrak's "visual" group when it's reachable, plus the ISS, Tiangong, Hubble and other bright satellites. A pass counts as visible when the satellite is more than 10° up, the Sun is more than 6° below the horizon, and the satellite is still in sunlight. Times show in the town's own time zone. Predictions are good for a few days after the data date, and the daily Action keeps them fresh. To add a town, add a line to `CITIES` in `passes.js` and a `city.<key>` name to each language file.
-
-## Teacher's guide
-
-`site/teacher.html` holds eight one-page lesson plans (40 min each, each with an activity that needs no screen) plus a cover page. Print it from the browser, or use `teacher-guide.pdf`. To rebuild the PDF after editing, open the page in Chrome and choose Print → Save as PDF (A4).
-
-## Put it online (GitHub Pages)
-
-1. Push this folder to a GitHub repo (e.g. `whats-up-there`).
-2. In the repo, go to **Settings → Pages → Source: GitHub Actions**.
-3. `pages.yml` deploys `site/` on every push. `update-data.yml` reruns the notebook every day at 03:17 UTC and commits fresh data, which triggers a new deploy.
-4. The site will be at `https://<user>.github.io/whats-up-there/`.
 
 ## Project structure
 
