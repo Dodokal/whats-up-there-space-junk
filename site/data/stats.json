@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-04T13:47+00:00",
+ "updated": "2026-12-05T12:00+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 34988,
-  "working": 17463,
+  "total": 34987,
+  "working": 17461,
   "old": 2906,
-  "rocket": 2255,
+  "rocket": 2256,
   "debris": 12357,
   "unknown": 7
  },
  "ever_catalogued": 71518,
- "payloads_ever": 28502,
+ "payloads_ever": 28501,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  3899
+  3898
  ],
  "still_up": [
   0,
@@ -224,12 +224,12 @@
   213,
   153,
   345,
-  1009,
+  1008,
   1739,
   2285,
   2547,
   4399,
-  3856
+  3855
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,8 +237,8 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14010,
-   "working": 13210,
+   "up": 14008,
+   "working": 13208,
    "map": "United States of America"
   },
   {
@@ -272,8 +272,8 @@
   {
    "code": "TBD",
    "name": "Not known yet",
-   "up": 150,
-   "working": 120,
+   "up": 149,
+   "working": 119,
    "map": null
   },
   {
@@ -300,8 +300,8 @@
   {
    "code": "GER",
    "name": "Germany",
-   "up": 103,
-   "working": 78,
+   "up": 104,
+   "working": 79,
    "map": "Germany"
   },
   {
@@ -1184,11 +1184,11 @@
   }
  ],
  "zones": {
-  "low": 29486,
+  "low": 29485,
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11180,
+ "starlink": 11179,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
