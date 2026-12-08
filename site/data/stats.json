@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T13:32+00:00",
+ "updated": "2026-12-08T14:32+00:00",
  "sources": {
-  "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
-  "satcat": "https://celestrak.org/pub/satcat.csv",
+  "active_tle": "https://raw.githubusercontent.com/jtmiclat/celestrak-historical/main/raw-data/tle-data.txt",
+  "satcat": "https://raw.githubusercontent.com/astrion-tech/celestrak-mirror/main/satcat/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 34990,
-  "working": 17464,
-  "old": 2906,
-  "rocket": 2256,
-  "debris": 12357,
+  "total": 34979,
+  "working": 17457,
+  "old": 2905,
+  "rocket": 2254,
+  "debris": 12356,
   "unknown": 7
  },
  "ever_catalogued": 71523,
@@ -215,7 +215,7 @@
   83,
   87,
   89,
-  83,
+  82,
   122,
   137,
   124,
@@ -224,10 +224,10 @@
   213,
   153,
   345,
-  1007,
-  1739,
+  1004,
+  1737,
   2285,
-  2546,
+  2544,
   4399,
   3859
  ],
@@ -237,8 +237,8 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14005,
-   "working": 13205,
+   "up": 14000,
+   "working": 13200,
    "map": "United States of America"
   },
   {
@@ -251,8 +251,8 @@
   {
    "code": "CIS",
    "name": "Russia (and the former Soviet Union)",
-   "up": 1688,
-   "working": 389,
+   "up": 1686,
+   "working": 387,
    "map": "Russia"
   },
   {
@@ -286,7 +286,7 @@
   {
    "code": "IND",
    "name": "India",
-   "up": 118,
+   "up": 117,
    "working": 78,
    "map": "India"
   },
@@ -1184,11 +1184,11 @@
   }
  ],
  "zones": {
-  "low": 29488,
+  "low": 29477,
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11177,
+ "starlink": 11172,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
