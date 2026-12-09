@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08T14:32+00:00",
+ "updated": "2026-12-09T16:48+00:00",
  "sources": {
-  "active_tle": "https://raw.githubusercontent.com/jtmiclat/celestrak-historical/main/raw-data/tle-data.txt",
-  "satcat": "https://raw.githubusercontent.com/astrion-tech/celestrak-mirror/main/satcat/satcat.csv",
+  "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
+  "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 34979,
-  "working": 17457,
-  "old": 2905,
-  "rocket": 2254,
-  "debris": 12356,
+  "total": 34968,
+  "working": 17449,
+  "old": 2906,
+  "rocket": 2253,
+  "debris": 12353,
   "unknown": 7
  },
  "ever_catalogued": 71523,
@@ -223,11 +223,11 @@
   158,
   213,
   153,
-  345,
-  1004,
-  1737,
+  343,
+  1002,
+  1735,
   2285,
-  2544,
+  2543,
   4399,
   3859
  ],
@@ -237,8 +237,8 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14000,
-   "working": 13200,
+   "up": 13994,
+   "working": 13193,
    "map": "United States of America"
   },
   {
@@ -265,8 +265,8 @@
   {
    "code": "JPN",
    "name": "Japan",
-   "up": 237,
-   "working": 149,
+   "up": 236,
+   "working": 148,
    "map": "Japan"
   },
   {
@@ -1150,7 +1150,7 @@
    "who": "China",
    "what": "China destroyed its own old weather satellite with a missile, as a test.",
    "pieces": 3535,
-   "still_up": 2313
+   "still_up": 2312
   },
   {
    "key": "irco",
@@ -1184,11 +1184,11 @@
   }
  ],
  "zones": {
-  "low": 29477,
+  "low": 29466,
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11172,
+ "starlink": 11166,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
