@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-09T16:48+00:00",
+ "updated": "2026-12-10T18:17+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 34968,
-  "working": 17449,
-  "old": 2906,
-  "rocket": 2253,
-  "debris": 12353,
+  "total": 34978,
+  "working": 17461,
+  "old": 2905,
+  "rocket": 2254,
+  "debris": 12351,
   "unknown": 7
  },
- "ever_catalogued": 71523,
- "payloads_ever": 28506,
+ "ever_catalogued": 71540,
+ "payloads_ever": 28522,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  3903
+  3919
  ],
  "still_up": [
   0,
@@ -223,13 +223,13 @@
   158,
   213,
   153,
-  343,
-  1002,
+  342,
+  1001,
   1735,
-  2285,
+  2283,
   2543,
-  4399,
-  3859
+  4398,
+  3875
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,8 +237,8 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 13994,
-   "working": 13193,
+   "up": 13989,
+   "working": 13189,
    "map": "United States of America"
   },
   {
@@ -251,8 +251,8 @@
   {
    "code": "CIS",
    "name": "Russia (and the former Soviet Union)",
-   "up": 1686,
-   "working": 387,
+   "up": 1702,
+   "working": 403,
    "map": "Russia"
   },
   {
@@ -1184,11 +1184,11 @@
   }
  ],
  "zones": {
-  "low": 29466,
+  "low": 29476,
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11166,
+ "starlink": 11162,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
