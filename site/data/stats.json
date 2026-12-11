@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-10T18:17+00:00",
+ "updated": "2026-12-11T19:39+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 34978,
-  "working": 17461,
-  "old": 2905,
+  "total": 35052,
+  "working": 17534,
+  "old": 2907,
   "rocket": 2254,
-  "debris": 12351,
+  "debris": 12350,
   "unknown": 7
  },
- "ever_catalogued": 71540,
- "payloads_ever": 28522,
+ "ever_catalogued": 71619,
+ "payloads_ever": 28600,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  3919
+  3997
  ],
  "still_up": [
   0,
@@ -224,12 +224,12 @@
   213,
   153,
   342,
-  1001,
+  998,
   1735,
   2283,
   2543,
   4398,
-  3875
+  3953
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,15 +237,15 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 13989,
-   "working": 13189,
+   "up": 14026,
+   "working": 13225,
    "map": "United States of America"
   },
   {
    "code": "PRC",
    "name": "China",
-   "up": 1720,
-   "working": 1614,
+   "up": 1726,
+   "working": 1619,
    "map": "China"
   },
   {
@@ -258,8 +258,8 @@
   {
    "code": "UK",
    "name": "United Kingdom",
-   "up": 726,
-   "working": 700,
+   "up": 758,
+   "working": 732,
    "map": "United Kingdom"
   },
   {
@@ -1150,7 +1150,7 @@
    "who": "China",
    "what": "China destroyed its own old weather satellite with a missile, as a test.",
    "pieces": 3535,
-   "still_up": 2312
+   "still_up": 2311
   },
   {
    "key": "irco",
@@ -1184,11 +1184,11 @@
   }
  ],
  "zones": {
-  "low": 29476,
+  "low": 29550,
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11162,
+ "starlink": 11159,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
