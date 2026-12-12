@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-11T19:39+00:00",
+ "updated": "2026-12-12T18:18+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 35052,
-  "working": 17534,
+  "total": 35075,
+  "working": 17559,
   "old": 2907,
-  "rocket": 2254,
-  "debris": 12350,
+  "rocket": 2255,
+  "debris": 12347,
   "unknown": 7
  },
- "ever_catalogued": 71619,
- "payloads_ever": 28600,
+ "ever_catalogued": 71648,
+ "payloads_ever": 28628,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  3997
+  4025
  ],
  "still_up": [
   0,
@@ -227,9 +227,9 @@
   998,
   1735,
   2283,
-  2543,
+  2541,
   4398,
-  3953
+  3980
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,22 +237,22 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14026,
-   "working": 13225,
+   "up": 14049,
+   "working": 13247,
    "map": "United States of America"
   },
   {
    "code": "PRC",
    "name": "China",
-   "up": 1726,
-   "working": 1619,
+   "up": 1727,
+   "working": 1620,
    "map": "China"
   },
   {
    "code": "CIS",
    "name": "Russia (and the former Soviet Union)",
-   "up": 1702,
-   "working": 403,
+   "up": 1705,
+   "working": 406,
    "map": "Russia"
   },
   {
@@ -557,13 +557,6 @@
    "map": "Pakistan"
   },
   {
-   "code": "MEX",
-   "name": "Mexico",
-   "up": 10,
-   "working": 5,
-   "map": "Mexico"
-  },
-  {
    "code": "DEN",
    "name": "Denmark",
    "up": 10,
@@ -576,6 +569,13 @@
    "up": 10,
    "working": 10,
    "map": "Belgium"
+  },
+  {
+   "code": "MEX",
+   "name": "Mexico",
+   "up": 9,
+   "working": 4,
+   "map": "Mexico"
   },
   {
    "code": "NATO",
@@ -928,13 +928,6 @@
    "map": "Croatia"
   },
   {
-   "code": "DJI",
-   "name": "Djibouti",
-   "up": 1,
-   "working": 1,
-   "map": "Djibouti"
-  },
-  {
    "code": "BWA",
    "name": "Botswana",
    "up": 1,
@@ -1117,7 +1110,7 @@
    "code": "DJI",
    "name": "Djibouti",
    "ever": 2,
-   "up": 1,
+   "up": 0,
    "first_year": 2023,
    "first_name": "DJIBOUTI-1A",
    "map": "Djibouti"
@@ -1150,7 +1143,7 @@
    "who": "China",
    "what": "China destroyed its own old weather satellite with a missile, as a test.",
    "pieces": 3535,
-   "still_up": 2311
+   "still_up": 2310
   },
   {
    "key": "irco",
@@ -1184,7 +1177,7 @@
   }
  ],
  "zones": {
-  "low": 29550,
+  "low": 29573,
   "middle": 3598,
   "high": 1904
  },
