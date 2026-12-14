@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13T17:48+00:00",
+ "updated": "2026-12-14T19:21+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 35072,
-  "working": 17557,
+  "total": 35070,
+  "working": 17555,
   "old": 2907,
   "rocket": 2254,
   "debris": 12347,
   "unknown": 7
  },
- "ever_catalogued": 71648,
- "payloads_ever": 28628,
+ "ever_catalogued": 71649,
+ "payloads_ever": 28629,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  4025
+  4026
  ],
  "still_up": [
   0,
@@ -224,12 +224,12 @@
   213,
   153,
   341,
-  998,
+  997,
   1735,
-  2282,
+  2281,
   2541,
   4398,
-  3980
+  3981
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,8 +237,8 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14047,
-   "working": 13246,
+   "up": 14048,
+   "working": 13247,
    "map": "United States of America"
   },
   {
@@ -272,8 +272,8 @@
   {
    "code": "TBD",
    "name": "Not known yet",
-   "up": 154,
-   "working": 124,
+   "up": 148,
+   "working": 118,
    "map": null
   },
   {
@@ -335,8 +335,8 @@
   {
    "code": "CA",
    "name": "Canada",
-   "up": 77,
-   "working": 56,
+   "up": 78,
+   "working": 57,
    "map": "Canada"
   },
   {
@@ -405,8 +405,8 @@
   {
    "code": "FIN",
    "name": "Finland",
-   "up": 30,
-   "working": 29,
+   "up": 33,
+   "working": 32,
    "map": "Finland"
   },
   {
@@ -1177,11 +1177,11 @@
   }
  ],
  "zones": {
-  "low": 29570,
+  "low": 29568,
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11157,
+ "starlink": 11155,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
