@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:11+00:00",
+ "updated": "2026-12-16T14:26+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
@@ -7,13 +7,13 @@
  },
  "in_orbit": {
   "total": 35080,
-  "working": 17562,
-  "old": 2907,
+  "working": 17560,
+  "old": 2906,
   "rocket": 2257,
-  "debris": 12347,
+  "debris": 12350,
   "unknown": 7
  },
- "ever_catalogued": 71662,
+ "ever_catalogued": 71666,
  "payloads_ever": 28639,
  "years": [
   1957,
@@ -223,10 +223,10 @@
   158,
   213,
   153,
-  340,
-  995,
+  339,
+  994,
   1735,
-  2281,
+  2280,
   2541,
   4398,
   3991
@@ -237,8 +237,8 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14046,
-   "working": 13245,
+   "up": 14044,
+   "working": 13244,
    "map": "United States of America"
   },
   {
@@ -272,8 +272,8 @@
   {
    "code": "TBD",
    "name": "Not known yet",
-   "up": 148,
-   "working": 118,
+   "up": 147,
+   "working": 117,
    "map": null
   },
   {
@@ -1181,7 +1181,7 @@
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11152,
+ "starlink": 11150,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
