@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-16T14:26+00:00",
+ "updated": "2026-12-17T09:54+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 35080,
-  "working": 17560,
-  "old": 2906,
-  "rocket": 2257,
-  "debris": 12350,
+  "total": 35085,
+  "working": 17559,
+  "old": 2907,
+  "rocket": 2258,
+  "debris": 12354,
   "unknown": 7
  },
- "ever_catalogued": 71666,
- "payloads_ever": 28639,
+ "ever_catalogued": 71673,
+ "payloads_ever": 28641,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  4036
+  4038
  ],
  "still_up": [
   0,
@@ -226,10 +226,10 @@
   339,
   994,
   1735,
-  2280,
+  2279,
   2541,
-  4398,
-  3991
+  4397,
+  3993
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,15 +237,15 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14044,
-   "working": 13244,
+   "up": 14042,
+   "working": 13241,
    "map": "United States of America"
   },
   {
    "code": "PRC",
    "name": "China",
-   "up": 1736,
-   "working": 1629,
+   "up": 1738,
+   "working": 1631,
    "map": "China"
   },
   {
@@ -272,8 +272,8 @@
   {
    "code": "TBD",
    "name": "Not known yet",
-   "up": 147,
-   "working": 117,
+   "up": 146,
+   "working": 116,
    "map": null
   },
   {
@@ -291,18 +291,18 @@
    "map": "India"
   },
   {
+   "code": "GER",
+   "name": "Germany",
+   "up": 105,
+   "working": 80,
+   "map": "Germany"
+  },
+  {
    "code": "IT",
    "name": "Italy",
    "up": 105,
    "working": 92,
    "map": "Italy"
-  },
-  {
-   "code": "GER",
-   "name": "Germany",
-   "up": 104,
-   "working": 79,
-   "map": "Germany"
   },
   {
    "code": "ITSO",
@@ -1177,11 +1177,11 @@
   }
  ],
  "zones": {
-  "low": 29578,
+  "low": 29583,
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11150,
+ "starlink": 11148,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
