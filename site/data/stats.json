@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:16+00:00",
+ "updated": "2026-12-20T09:26+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
@@ -9,12 +9,12 @@
   "total": 35071,
   "working": 17551,
   "old": 2907,
-  "rocket": 2257,
-  "debris": 12349,
+  "rocket": 2258,
+  "debris": 12348,
   "unknown": 7
  },
- "ever_catalogued": 71673,
- "payloads_ever": 28641,
+ "ever_catalogued": 71675,
+ "payloads_ever": 28642,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  4038
+  4039
  ],
  "still_up": [
   0,
@@ -225,11 +225,11 @@
   152,
   337,
   994,
-  1735,
+  1734,
   2277,
   2540,
   4395,
-  3993
+  3994
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,15 +237,15 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14036,
-   "working": 13235,
+   "up": 14035,
+   "working": 13234,
    "map": "United States of America"
   },
   {
    "code": "PRC",
    "name": "China",
-   "up": 1737,
-   "working": 1630,
+   "up": 1738,
+   "working": 1631,
    "map": "China"
   },
   {
@@ -1181,7 +1181,7 @@
   "middle": 3598,
   "high": 1904
  },
- "starlink": 11143,
+ "starlink": 11142,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
