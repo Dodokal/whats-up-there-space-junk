@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-27T10:20+00:00",
+ "updated": "2026-12-28T11:35+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 35138,
-  "working": 17616,
-  "old": 2909,
-  "rocket": 2260,
+  "total": 35148,
+  "working": 17626,
+  "old": 2910,
+  "rocket": 2261,
   "debris": 12344,
-  "unknown": 9
+  "unknown": 7
  },
- "ever_catalogued": 71768,
- "payloads_ever": 28729,
+ "ever_catalogued": 71780,
+ "payloads_ever": 28741,
  "years": [
   1957,
   1958,
@@ -157,7 +157,7 @@
   2897,
   2823,
   4509,
-  4126
+  4138
  ],
  "still_up": [
   0,
@@ -223,13 +223,13 @@
   158,
   213,
   152,
-  334,
-  990,
+  333,
+  989,
   1731,
   2276,
   2539,
   4392,
-  4078
+  4090
  ],
  "peak_year": 2025,
  "peak_launched": 4509,
@@ -237,22 +237,22 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14086,
-   "working": 13283,
+   "up": 14084,
+   "working": 13281,
    "map": "United States of America"
   },
   {
    "code": "PRC",
    "name": "China",
-   "up": 1756,
-   "working": 1649,
+   "up": 1767,
+   "working": 1659,
    "map": "China"
   },
   {
    "code": "CIS",
    "name": "Russia (and the former Soviet Union)",
-   "up": 1704,
-   "working": 405,
+   "up": 1705,
+   "working": 406,
    "map": "Russia"
   },
   {
@@ -1177,11 +1177,11 @@
   }
  ],
  "zones": {
-  "low": 29634,
+  "low": 29643,
   "middle": 3600,
-  "high": 1904
+  "high": 1905
  },
- "starlink": 11156,
+ "starlink": 11154,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
