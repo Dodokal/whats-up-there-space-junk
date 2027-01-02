@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01T11:09+00:00",
+ "updated": "2027-01-02T10:27+00:00",
  "sources": {
   "active_tle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
   "satcat": "https://celestrak.org/pub/satcat.csv",
   "world": "https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-110m.json"
  },
  "in_orbit": {
-  "total": 35180,
-  "working": 17654,
-  "old": 2910,
+  "total": 35163,
+  "working": 17638,
+  "old": 2909,
   "rocket": 2263,
   "debris": 12344,
   "unknown": 9
@@ -227,9 +227,9 @@
   152,
   330,
   987,
-  1715,
-  2274,
-  2532,
+  1706,
+  2270,
+  2528,
   4391,
   4149,
   0
@@ -240,8 +240,8 @@
   {
    "code": "US",
    "name": "United States",
-   "up": 14105,
-   "working": 13302,
+   "up": 14088,
+   "working": 13285,
    "map": "United States of America"
   },
   {
@@ -367,7 +367,7 @@
    "code": "ORB",
    "name": "ORBCOMM",
    "up": 59,
-   "working": 14,
+   "working": 15,
    "map": null
   },
   {
@@ -1180,11 +1180,11 @@
   }
  ],
  "zones": {
-  "low": 29674,
+  "low": 29657,
   "middle": 3601,
   "high": 1905
  },
- "starlink": 11152,
+ "starlink": 11135,
  "first": [
   {
    "OBJECT_NAME": "SL-1 R/B",
